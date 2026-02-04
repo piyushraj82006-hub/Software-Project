@@ -1,0 +1,84 @@
+:root {
+  --primary-color: #ff9800;
+  --secondary-color: #ffffff;
+  --bg-gradient: linear-gradient(135deg, #1e3c72, #2a5298);
+  --text-color: #ffffff;
+}
+
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: var(--bg-gradient);
+  color: var(--text-color);
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1.1rem;
+  max-width: 520px;
+  margin-bottom: 32px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Base button */
+.btn {
+  padding: 12px 26px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Primary button */
+.primary {
+  background-color: var(--primary-color);
+  color: #000;
+}
+
+/* Secondary button */
+.secondary {
+  background-color: var(--secondary-color);
+  color: #2a5298;
+}
+
+/* Hover effect */
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* Keyboard accessibility */
+.btn:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, 0.7);
+  outline-offset: 3px;
+}
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+}
